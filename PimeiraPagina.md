@@ -9,6 +9,5 @@
     <input type="password" id="senha" name="senha" required><br><br>
     <input type="submit" value="Adotar">
 </form>
-[pinguins](https://pt.wikipedia.org/wiki/Pinguim)
 
 ![Pinguin 1](https://github.com/YasminMell0/Avaliacao2Bimestre/blob/main/img/image%20(12).png)
